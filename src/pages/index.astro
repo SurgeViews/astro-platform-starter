@@ -1,19 +1,105 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Surge Views">
+    <div class="max-w-4xl mx-auto py-12">
+        <div class="text-center mb-16">
+            <img src="/logo.png" alt="Surge Views" class="mx-auto mb-6" style="max-width: 200px;" />
+            <p class="text-2xl mb-4 font-bold">Sports & Entertainment Podcast Headline & Clip Strategist</p>
+            <p class="text-xl italic">Engineering viral moments.</p>
+        </div>
+
+        <section class="mb-12">
+            <h2 class="mb-4">The Opportunity</h2>
+            <p class="text-lg">
+                Sports and entertainment podcasts have some of the best conversations in media — but most networks leave reach on the table. Viral moments get lost inside long episodes because they're not framed for social discovery or algorithmic traction.
+            </p>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="mb-4">The Solution</h2>
+            <p class="text-lg">
+                I specialize in identifying those high-energy, high-emotion moments from within podcasts — the heated debates, bold predictions, and authentic reactions — and transforming them into scroll-stopping headlines and clips that go viral across YouTube, TikTok, and podcast platforms.
+            </p>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="mb-4">My Background</h2>
+            <p class="text-lg">
+                I currently work with major sports and entertainment media brands, developing viral headline strategies and finding the most engaging soundbites to distribute across social channels and affiliate networks. Now, I offer that same expertise directly to networks looking to scale audience growth through optimized headlines and clip packaging.
+            </p>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="mb-4">What I Offer</h2>
+            <ul class="text-lg list-disc pl-8 space-y-2">
+                <li>Headline and episode title writing for all network shows</li>
+                <li>Viral moment identification and time stamping</li>
+                <li>Clip headline writing for short-form content</li>
+                <li>Strategic consistency across titles, thumbnails, and captions</li>
+                <li>Platform-optimized phrasing for YouTube, TikTok, and podcast feeds</li>
+                <li>Available on annual retainer for select networks</li>
+            </ul>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="mb-6">Let's Connect</h2>
+            <p class="text-lg mb-8">
+                If you'd like to see how this approach could elevate your network, I can create a sample headline and clip strategy based on one of your recent episodes. Let's connect and turn your podcast conversations into viral moments.
+            </p>
+            
+            <div class="bg-white/90 backdrop-blur-sm p-8 rounded-lg shadow-lg">
+                <h3 class="text-2xl font-bold mb-6 text-center">Contact Us</h3>
+                <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="space-y-6">
+                    <input type="hidden" name="form-name" value="contact" />
+                    <p class="hidden">
+                        <label>
+                            Don't fill this out if you're human: <input name="bot-field" />
+                        </label>
+                    </p>
+                    
+                    <div>
+                        <label for="name" class="block mb-2 font-semibold">Name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                        />
+                    </div>
+                    
+                    <div>
+                        <label for="email" class="block mb-2 font-semibold">Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                        />
+                    </div>
+                    
+                    <div>
+                        <label for="message" class="block mb-2 font-semibold">Message</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="6" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                        ></textarea>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-lg">Send Message</button>
+                    </div>
+                </form>
+                <p class="text-center mt-6 text-gray-700">
+                    Or email directly: <a href="mailto:Eric@Surgeviews.com" class="font-semibold">Eric@Surgeviews.com</a>
+                </p>
+            </div>
+        </section>
+    </div>
 </Layout>
